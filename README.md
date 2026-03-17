@@ -1,12 +1,11 @@
 # Predictive-Analytics-Lab-Exam-2
-# Predictive Analytics Lab Exam-2
 
-## 📌 Objective
+## Objective
 The objective of this lab exam is to perform a binary classification task using the given dataset and evaluate the performance of the model.
 
 ---
 
-## 📊 Dataset Description
+## Dataset Description
 The dataset contains three columns:
 - Feature1 (continuous numerical feature)
 - Feature2 (numerical feature)
@@ -18,7 +17,7 @@ After preprocessing:
 
 ---
 
-## 🔍 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 
 ### Basic Information:
 - Feature1 and Feature2 have no missing values
@@ -36,14 +35,14 @@ The dataset is imbalanced, with more "No" values than "Yes".
 
 ---
 
-## 🤖 Model Used
+##  Model Used
 - Logistic Regression
 - Data scaling done using StandardScaler
 - Train-Test Split: 80% training and 20% testing
 
 ---
 
-## 📈 Model Performance
+## Model Performance
 
 ### Accuracy:
 0.535 (53.5%)
@@ -60,7 +59,7 @@ The dataset is imbalanced, with more "No" values than "Yes".
 
 ---
 
-## 📉 Decision Boundary
+## Decision Boundary
 
 The decision boundary shows how the model separates the two classes:
 
@@ -68,14 +67,14 @@ The decision boundary shows how the model separates the two classes:
 
 ---
 
-## ⚠️ Observations
+## Observations
 - Dataset is imbalanced
 - Model performs better for class "No"
 - Accuracy is moderate due to overlapping feature values
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - Pandas
 - NumPy
@@ -84,6 +83,6 @@ The decision boundary shows how the model separates the two classes:
 
 ---
 
-## ✅ Conclusion
+## Conclusion
 A Logistic Regression model was successfully built and evaluated.  
 The model achieved moderate accuracy due to class imbalance and overlapping data points.
